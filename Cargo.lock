@@ -423,9 +423,9 @@ checksum = "1e748733b7cbc798e1434b6ac524f0c1ff2ab456fe201501e6497c8417a4fc33"
 
 [[package]]
 name = "c2pa"
-version = "0.92.9"
+version = "0.92.10"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8a8a5dd340464f0944a8a49e90490529b72b8bf9e34df41b023409cec879343d"
+checksum = "a648e3e4767d70e415cd843f9ff39d9fdd5f8dd59d5453ede824ee1434b16659"
 dependencies = [
  "asn1-rs",
  "async-generic",
